@@ -3,11 +3,18 @@
   <channel>
     <title>Release Notes :: WebLogic Kubernetes Toolkit UI</title>
     <link>https://oracle.github.io/weblogic-toolkit-ui/release/index.html</link>
-    <description>Changes in Release 2.0.4 Major New Features Other Changes Bugs Fixes Known Issues Major New Features None&#xA;Other Changes None&#xA;Bug Fixes #503 - Fixed issue with Traefik ingress controller installation due to helm chart structure change. Known Issues When using an RPM or DEB installation, the Auto Update dialog appears but the Update Now and Update On Exit buttons do not work unless the user has handled the authentication problem. For example, starting the application using sudo wktui --no-sandbox or using an authentication agent like polkit allows the updates to function properly.</description>
+    <description>Changes in Release 2.0.5 Major New Features Other Changes Bugs Fixes Known Issues Major New Features None&#xA;Other Changes #504 - Added Model Editor support for the FeatureCompatibility and BatchConfig MBeans. #505 - Added Model Editor support for WebLogic Server 26.1. #512 - Added context menus to the Archive Editor. Bug Fixes #506 - Upgraded to Electron 45.1.0 to mitigate Node.js CVEs. #507 - Fixed a bug that suppressed WKT tool installation failures. #508 - Fixed an issue with ForeignServer file chooser tests mishandling Windows paths. #509 - Fixed an issue in the Preferences dialog that was preventing the use of copy, paste, undo, and redo. #510 - Added GitHub token-based authentication when installing WKT tools to work around GitHub rate limits. Known Issues When using an RPM or DEB installation, the Auto Update dialog appears but the Update Now and Update On Exit buttons do not work unless the user has handled the authentication problem. For example, starting the application using sudo wktui --no-sandbox or using an authentication agent like polkit allows the updates to function properly.</description>
     <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Wed, 24 Jul 2024 14:09:00 -0500</lastBuildDate>
     <atom:link href="https://oracle.github.io/weblogic-toolkit-ui/release/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Release 2.0.4</title>
+      <link>https://oracle.github.io/weblogic-toolkit-ui/release/release-2.0.4/index.html</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://oracle.github.io/weblogic-toolkit-ui/release/release-2.0.4/index.html</guid>
+      <description>Changes in Release 2.0.4 Major New Features Other Changes Bugs Fixes Known Issues Major New Features None&#xA;Other Changes None&#xA;Bug Fixes #503 - Fixed issue with Traefik ingress controller installation due to helm chart structure change. Known Issues When using an RPM or DEB installation, the Auto Update dialog appears but the Update Now and Update On Exit buttons do not work unless the user has handled the authentication problem. For example, starting the application using sudo wktui --no-sandbox or using an authentication agent like polkit allows the updates to function properly.</description>
+    </item>
     <item>
       <title>Release 2.0.3</title>
       <link>https://oracle.github.io/weblogic-toolkit-ui/release/release-2.0.3/index.html</link>
